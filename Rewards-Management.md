@@ -10,7 +10,7 @@ The reward data file is an array of json objects. The number of objects depends 
 
 Reward object properties:
 
-- "day" - day of the month for which the award will be granted (not taken into account, created for convenience)
+- "day" - day of the month for which the reward will be granted (not taken into account, created for convenience)
 
 - "type" - reward type
 
