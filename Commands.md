@@ -4,7 +4,7 @@ Module commands are registered as arguments to the Core commands: "/oxygenc", "/
 
 ### Server - Operators
 
-**Serialize item data:** "/oxygenop dailyrewards -write-stack <file name>"
+**Serialize item data:** "/oxygenop dailyrewards -write-stack {file name}"
 
 This command will help you to get special json-serialized data of item for rewards management files. It properly serialize all NBT and Forge Capabilities data of the held item. The file with specified name will be created in "./minecraft/config/oxygen/data/server/daily rewards/itemstack/" directory.
 
