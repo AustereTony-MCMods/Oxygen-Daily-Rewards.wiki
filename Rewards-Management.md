@@ -18,7 +18,7 @@ Two types are currently available: "ITEM" and "CURRENCY".
 
 - "description" - inscription under reward icon
 
-The iscription is designed to briefly describe the reward (“item” or “currency”) for ease. A specific value ("Item") or a localization key ("oxygen_dailyrewards.description.item") can be used.
+The inscription is designed to briefly describe the reward (“item” or “currency”) for ease. A specific value ("Item") or a localization key ("oxygen_dailyrewards.description.item") can be used.
 
 - "amount" - amount of reward
 
