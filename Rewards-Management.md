@@ -14,22 +14,30 @@ Reward object properties:
 
 - "type" - reward type
 
-Two types are currently available: "ITEM" and "CURRENCY".
+Two types are currently available: "ITEM", "CURRENCY" and "COMMAND".
 
 - "description" - inscription under reward icon
 
 The inscription is designed to briefly describe the reward (“item” or “currency”) for ease. A specific value ("Item") or a localization key ("oxygen_dailyrewards.description.item") can be used.
 
-- "amount" - amount of reward
+- "amount" - amount of reward (not used for "COMMAND" type)
 
 - "special" - unique reward flag
 
 The flag can be used to demonstrate the value of the reward (if "true", a star will be displayed in the upper right corner of the reward widget).
 
-The last parameter depends on the type of reward:
-
-- **ITEM** - "itemstack" json object with item data
+- "itemstack" (only for "ITEM" type) - json object with item data
 
 The data of any item can be obtained in the game with the chat command, for more details see the "Commands" section.
 
-- **CURRENCY**: - "currency_index" primitive, indicating currency index
+- "currency_index" (only for "CURRENCY" type) - primitive, indicating currency index
+
+- "tooltip" (only for "COMMAND" type) - text will be displayed when you hover over the reward icon
+
+- "icon" (only for "COMMAND" type) - image to be used as a reward icon
+
+The image width should be a multiple of 48 pixels (small widget) or 96 pixels (large widget). The higher the resolution, the better the quality. Images should be located in the ".minecraft/config/oxygen/data/server/ daily rewards/icons/" folder.
+
+- "commands" (only for "COMMAND" type) - string containing commands for the console
+
+Commands must begin with a slash "/" and be separated by a semicolon ";". Pointers: "@p" is the player’s nickname, "@pX" is the player’s coordinate in X, "@pY" is the player’s coordinate in Y, "@pZ" is the player’s coordinate in Z.
