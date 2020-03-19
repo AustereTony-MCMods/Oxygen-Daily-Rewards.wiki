@@ -28,7 +28,7 @@ The flag can be used to demonstrate the value of the reward (if "true", a star w
 
 - "itemstack" (json object)(only for "ITEM" type) - json object with item data
 
-The data of any item can be obtained in the game with the chat command, for more details see the "Commands" section.
+The data of any item can be obtained in the game with the chat command "/oxygenc core -item -to-json {file name (single world, without '.json')}". File will be created in the ".minecraft/config/oxygen/data/client/core/itemstack/" folder.
 
 - "currency_index" (integer)(only for "CURRENCY" type) - currency index
 
