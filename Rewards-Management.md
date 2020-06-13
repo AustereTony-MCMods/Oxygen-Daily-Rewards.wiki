@@ -14,7 +14,7 @@ Reward object properties:
 
 - "type" (string) - reward type
 
-Currently available: "ITEM", "CURRENCY" and "COMMAND".
+Currently available: "ITEM", "CURRENCY", "COMMAND" and "SCRIPT".
 
 - "description" (string) - inscription under reward icon
 
@@ -36,8 +36,14 @@ The data of any item can be obtained in the game with the chat command "/oxygenc
 
 - "icon" (string)(only for "COMMAND" type) - image name (with ".png"), which will be used as a reward icon
 
-The image width should be a multiple of 48 pixels (small widget) or 96 pixels (large widget). The higher the resolution, the better the quality. Images should be located in the ".minecraft/config/oxygen/data/server/ daily rewards/icons/" folder.
+The image width should be a multiple of 48 pixels (small widget) or 96 pixels (large widget). The higher the resolution, the better the quality. Images should be located in the ".minecraft/config/oxygen/data/server/daily rewards/icons/" folder.
 
 - "commands" (string)(only for "COMMAND" type) - console commands
 
 Commands must begin with a slash "/" and be separated by a semicolon ";". Pointers: "@p" is the player’s nickname, "@pX" is the player’s coordinate in X, "@pY" is the player’s coordinate in Y, "@pZ" is the player’s coordinate in Z, "@dim" - dimension id.
+
+- "script" (string)(only for "SCRIPT" type) - executable script name
+
+The script should be located in the ".minecraft/config/oxygen/data/server/daily rewards/" folder. Scripts can be located in subfolders, then the name must additionally contain a directory (eg. "misc/misc_1.ts"). The script should return boolean "true" on successful execution to successfully complete reward transaction.
+
+Note: Script support is provided by the Scripting Adapter (WIP) add-ons, however Core has a built-in adapter for ECMAScript (TypeScript, JavaScript) and to activate it you need to set the value "enable_ecmascript_adapter: true" in the config "core.json".
