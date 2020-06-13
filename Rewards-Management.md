@@ -36,7 +36,7 @@ The data of any item can be obtained in the game with the chat command "/oxygenc
 
 - "icon" (string)(only for "COMMAND" type) - image name (with ".png"), which will be used as a reward icon
 
-The image width should be a multiple of 48 pixels (small widget) or 96 pixels (large widget). The higher the resolution, the better the quality. Images should be located in the ".minecraft/config/oxygen/data/server/daily rewards/icons/" folder.
+The image width should be a multiple of 48 pixels (small widget) or 96 pixels (large widget). The higher the resolution, the better the quality. Images should be located in the ".minecraft/config/oxygen/data/server/daily rewards/icons/" folder. Textures can be located in subfolders, then the name must additionally contain a directory (eg. "june/reward_7.png"). If there is no file, the standard texture "MISSING_TEXTURE" will be used.
 
 - "commands" (string)(only for "COMMAND" type) - console commands
 
