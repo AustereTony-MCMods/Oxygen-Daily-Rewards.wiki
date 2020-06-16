@@ -42,6 +42,8 @@ The image width should be a multiple of 48 pixels (small widget) or 96 pixels (l
 
 Commands must begin with a slash "/" and be separated by a semicolon ";". Pointers: "@p" is the player’s nickname, "@pX" is the player’s coordinate in X, "@pY" is the player’s coordinate in Y, "@pZ" is the player’s coordinate in Z, "@dim" - dimension id.
 
+_Note: some commands require command blocks to be enabled_
+
 - "script" (string)(only for "SCRIPT" type) - executable script name
 
 The script should be located in the ".minecraft/config/oxygen/data/server/daily rewards/" folder. Scripts can be located in subfolders, then the name must additionally contain a directory (eg. "misc/misc_1.ts"). The script should return boolean "true" on successful execution to successfully complete reward transaction.
